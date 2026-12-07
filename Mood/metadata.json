@@ -1,0 +1,6 @@
+{
+  "name": "TrustMe",
+  "description": "Mobile-first peer-to-peer escrow and double-blind account-swap marketplace for deals arranged on social media.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
